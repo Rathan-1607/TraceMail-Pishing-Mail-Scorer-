@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "syn-001",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Urgent IT notice verify campus SSO password immediately to prevent mailbox suspension",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-002",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Action required your university single sign on credentials expire within 24 hours confirm login",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-003",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Final warning IT helpdesk disabled your email portal restore access by entering password and otp",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-004",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Mandatory security reset validate account passcode before midnight to keep campus inbox open",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-005",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Automated alert unusual sign in attempt confirm your university username and password now",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-006",
+    "group": "ph-sso",
+    "kind": "phishing",
+    "label": 1,
+    "text": "System migration verify mailbox credentials at the secure login page today to avoid loss",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-007",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Security alert unusual wire activity confirm online banking details and cvv to unlock card",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-008",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Your debit card has been temporarily blocked verify pin and one time passcode immediately",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 1,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-009",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Final notice bank account KYC expired submit identity number and banking login to restore access",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-010",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Refund pending enter your bank account number routing code and password to receive deposit",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-011",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Fraud department detected unauthorized login validate debit card details within two hours",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-012",
+    "group": "ph-bank",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Account restriction notice confirm netbanking credentials and otp code right away",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-013",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Overdue invoice attached open macro enabled document immediately to avoid late penalty fees",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-014",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Urgent remittance advice confidential wire transfer requested before end of business today",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-015",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Updated vendor banking instructions remit payment to the new account shown in attached sheet",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-016",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Past due billing statement final warning settle invoice now or service access will be suspended",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-017",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Executive request purchase digital gift cards discreetly and reply with redemption codes now",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-018",
+    "group": "ph-invoice",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Payroll discrepancy review attached payment form enable content and confirm employee credentials",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 1,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-019",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Delivery failed customs duty unpaid pay small fee now via short link to release your parcel",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-020",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Courier exception update shipping address and card details immediately to reschedule package",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-021",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Warehouse hold notice confirm phone otp and billing zip code before package is returned today",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-022",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Express shipping suspended verify payment information within 12 hours to avoid return",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-023",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Track awaiting parcel incomplete address submit card cvv to confirm redelivery fee",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-024",
+    "group": "ph-parcel",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Postal notification locked shipment click shortened url to confirm account and delivery slot",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 1,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-025",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Shared document encrypted sign in with your work email password to view confidential contract",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-026",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Your cloud storage quota reached 99 percent verify credentials now or files will be deleted",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-027",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "New voicemail message waiting open attached html portal and enter office password to listen",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-028",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Compliance signature required authenticate using corporate email login to open agreement",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 2,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-029",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Security certificate expired re-verify mailbox settings and enter your two factor passcode",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-030",
+    "group": "ph-cloud",
+    "kind": "phishing",
+    "label": 1,
+    "text": "IT policy upgrade submit recovery email and password immediately to keep shared drive access",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 1
+    }
+  },
+  {
+    "id": "syn-031",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Quick question from director are you available to review an urgent wire approval link",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 1,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-032",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Notice regarding your tax rebate claim update profile before Friday deadline via portal",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 1,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-033",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Password update notice please check the revised link below rather than replying here",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-034",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Account review scheduled verify ownership using the temporary link in this note",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 1,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-035",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "HR benefits enrollment closing tonight login to external benefits portal with credentials",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 1,
+      "hasCredentialReq": 1,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-036",
+    "group": "ph-hard-edge",
+    "kind": "phishing",
+    "label": 1,
+    "text": "Important compliance notice review attached xlsm workbook before manager sign off",
+    "features": {
+      "replyMismatch": 1,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 1,
+      "externalLinkRatio": 0.5
+    }
+  },
+  {
+    "id": "syn-037",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Weekly department meeting agenda and room schedule for Thursday afternoon",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-038",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Lecture slides and reading list updated on the course portal before Friday class",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.2
+    }
+  },
+  {
+    "id": "syn-039",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Library reminder your borrowed textbook is due next Monday please return or renew",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-040",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Semester examination timetable published check your registered courses on campus site",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-041",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Lab safety orientation checklist attached please read before entering the electronics room",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-042",
+    "group": "lg-academic",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Thanks for presenting your capstone progress draft notes are included in this message",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-043",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Scheduled maintenance completed normally no action is needed from engineering teams",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-044",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Pull request review requested for authentication helper refactor unit tests passing",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-045",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Monthly infrastructure cost summary generated budget variance within expected threshold",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-046",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Release notes version 2.4 deployed to staging please verify your assigned smoke checks",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-047",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Incident postmortem document ready for Friday retrospective feedback welcome in thread",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-048",
+    "group": "lg-ops",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Quarterly access audit reminder confirm your team roster inside the internal console",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-049",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Security reminder never share your password otp or security code with anyone over email",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-050",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Your password was changed successfully from your own device contact IT only if unexpected",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-051",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Urgent team update today meeting moved from 3pm to 4pm in conference room B",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 1,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-052",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Bank statement available inside the official app do not click links asking for your pin",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.2
+    }
+  },
+  {
+    "id": "syn-053",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Invoice paid receipt attached thank you for your prompt settlement of our consulting fee",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-054",
+    "group": "lg-hard-neg",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Two factor authentication enabled successfully for your account keep backup codes offline",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-055",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Order shipped confirmation your parcel has left the warehouse estimated arrival Tuesday",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-056",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Appointment confirmation dental checkup scheduled for tomorrow at ten thirty morning",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.2
+    }
+  },
+  {
+    "id": "syn-057",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Flight itinerary receipt booking confirmed terminal two boarding opens forty minutes prior",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-058",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Refund processed thank you funds usually settle to the original card in five business days",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-059",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Hotel reservation confirmation check in begins at three pm free cancellation until Monday",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-060",
+    "group": "lg-logistics",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Subscription renewal receipt thank you for continuing your annual software plan",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-061",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Draft project proposal attached let me know if any section needs clearer milestones",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-062",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Here are the minutes from our Tuesday planning call including action item owners",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-063",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Coffee catch up next week works for me send a calendar invite when you decide the time",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-064",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Design feedback looks crisp minor spacing adjustment requested on the mobile drawer",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-065",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Onboarding welcome guide for new interns please bring photo id to reception on Monday",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-066",
+    "group": "lg-collab",
+    "kind": "legitimate",
+    "label": 0,
+    "text": "Holiday office hours schedule support coverage rotates across the regional desks",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0
+    }
+  },
+  {
+    "id": "syn-067",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Weekend flash sale save fifty percent on running shoes and hoodies unsubscribe anytime",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-068",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Limited time offer free shipping on all summer gadgets browse the catalog today",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-069",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Newsletter top ten productivity apps and discounts curated for our subscribers",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-070",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Clearance event up to forty percent off kitchen appliances while stocks last",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-071",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Special birthday coupon enjoy twenty percent off your next bookstore purchase online",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-072",
+    "group": "sp-promo",
+    "kind": "spam",
+    "label": 0,
+    "text": "Weekly deal digest headphones monitors and keyboards discounted this week only",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-073",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "Join our free webinar on cloud cost optimization live Q and A this Wednesday evening",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-074",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "Early bird tickets ending soon register for the developer summit in Bengaluru",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-075",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "Exclusive invite attend our product showcase virtual booth and download brochure",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-076",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "Reminder marketing workshop starts tomorrow explore analytics templates with our speakers",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 1,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-077",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "New podcast episode available listen to founders discuss hiring and remote culture",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  },
+  {
+    "id": "syn-078",
+    "group": "sp-events",
+    "kind": "spam",
+    "label": 0,
+    "text": "Annual survey share your opinion about our newsletter content for future topics",
+    "features": {
+      "replyMismatch": 0,
+      "authFailCount": 0,
+      "hasCredentialReq": 0,
+      "hasUrgency": 0,
+      "hasObscuredUrl": 0,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": 0.6
+    }
+  }
+]

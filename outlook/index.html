@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TraceMail · Outlook setup</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><img src="/icon-32.png" width="28" height="28" alt="">TraceMail for Outlook</header>
+<main>
+  <h1>Local server ready</h1>
+  <p>Keep the Outlook server running on this computer while you analyze messages.</p>
+  <section>
+    <h2>One-time installation</h2>
+    <p><a href="/manifest.xml" download="TraceMail.xml">Download the Outlook installation file</a></p>
+    <ol>
+      <li>Open <a target="_blank" rel="noopener noreferrer" href="https://aka.ms/olksideload">Outlook add-ins</a> with your Microsoft account.</li>
+      <li>Under <b>My add-ins</b>, find <b>Custom Addins</b> and choose <b>Add a custom add-in → Add from File</b>.</li>
+      <li>Select <b>TraceMail.xml</b> from Downloads. Review ReadItem access and install.</li>
+      <li>Open an email and choose <b>Apps → TraceMail → Analyze with TraceMail</b>.</li>
+    </ol>
+    <p>If your organization restricts custom add-ins, ask its Microsoft 365 administrator to install the manifest.</p>
+  </section>
+  <section>
+    <h2>What the panel reads</h2>
+    <p>TraceMail analyzes the selected message in memory using Outlook’s EML export. It runs locally with a 2 MB limit. Microsoft supplies the Office.js runtime. The panel has no archive or external reputation lookup.</p>
+  </section>
+  <footer>Requires an Outlook client and mailbox with Mailbox 1.14 support.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TraceMail · Email investigation</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script type="module" src="/pane.js"></script>
+</head>
+<body>
+  <header><img src="/icon-32.png" width="28" height="28" alt="">TraceMail</header>
+  <main>
+    <p id="status" role="status">Connecting to Outlook…</p>
+    <article hidden id="report">
+      <div class="score">
+        <div><span>Threat score</span><h1 id="verdict"></h1></div>
+        <strong><span id="risk"></span><small> / 100</small></strong>
+      </div>
+      <meter min="0" max="100" low="25" high="65" optimum="0" aria-label="Threat score"></meter>
+      <p id="advice"></p>
+      <section>
+        <h2>Message</h2>
+        <h3 id="subject"></h3>
+        <p id="sender"></p>
+      </section>
+      <section>
+        <h2>Findings</h2>
+        <div id="findings"></div>
+        <p id="warnings"></p>
+      </section>
+      <section>
+        <h2>Reported authentication</h2>
+        <dl id="auth"></dl>
+        <p>These results come from the message headers and may be forged.</p>
+      </section>
+      <section>
+        <h2>Relay route</h2>
+        <ol id="route"></ol>
+        <p id="routeNote"></p>
+      </section>
+    </article>
+    <button id="retry" hidden>Analyze current email</button>
+    <footer>Local analysis · 2 MB limit</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#faf9ff;--text:#211e35;--secondary:#59566c;--line:#dedbea;--purple:#6342d7;--score:var(--purple)}
+@media(prefers-color-scheme:dark){
+  :root{--paper:#151423;--text:#f6f3ff;--secondary:#bbb7cc;--line:#3a364d;--purple:#b7a4ff}
+}
+body{margin:0;background:var(--paper);color:var(--text);font:14px/1.5 'Segoe UI',sans-serif;overflow-wrap:anywhere}
+header{display:flex;align-items:center;gap:10px;padding:16px 18px;font-size:19px;font-weight:700;letter-spacing:-.5px;border-bottom:1px solid var(--line)}
+main{padding:18px;max-width:620px;margin:auto}
+[hidden]{display:none!important}
+h1,h2,h3,p,dl{margin:0}
+h1{font-size:20px;line-height:1.25}
+h2,.score div span{font-size:11px;font-weight:700;text-transform:uppercase;color:var(--secondary);letter-spacing:1.1px}
+h2{margin-bottom:9px}
+h3{font-size:15px}
+p,footer{font-size:13px;color:var(--secondary)}
+p:empty{display:none}
+.score{display:flex;align-items:center;justify-content:space-between;gap:10px}
+strong{white-space:nowrap;font-size:32px;color:var(--score);letter-spacing:-1px}
+small{font-size:13px;color:var(--secondary);letter-spacing:0}
+meter{width:100%;height:8px;display:block;margin:12px 0;appearance:none;background:var(--line);border:0;border-radius:8px}
+meter::-webkit-meter-bar{border:0;background:var(--line)}
+meter::-webkit-meter-bar{height:8px}
+meter::-webkit-meter-optimum-value,meter::-webkit-meter-suboptimum-value,meter::-webkit-meter-even-less-good-value{background:var(--score)}
+meter::-moz-meter-bar{background:var(--score)}
+section,footer{margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
+details{padding:7px 0}
+summary{cursor:pointer;font-weight:600}
+details p,#sender,#warnings{margin-top:5px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px;margin-bottom:8px}
+dd{margin:0;text-align:right;font-weight:600}
+ol{padding-left:20px;margin:0 0 8px}
+li{padding:4px 0}
+li::marker{color:var(--purple);font-weight:bold}
+li span{display:block;font-size:12px;color:var(--secondary)}
+button{cursor:pointer;margin-top:18px;font:inherit;font-weight:600;padding:10px;width:100%;background:#6845db;color:white;border:0;border-radius:9px}
+button:hover{background:#5632c9}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+footer{font-size:12px}
+a{color:var(--purple);font-weight:600}
+ol li{padding-block:6px}
+main>h1{margin-bottom:10px}
