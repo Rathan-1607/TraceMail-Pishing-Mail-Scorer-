@@ -13,6 +13,9 @@ export interface ModelArtifact {
   algorithm: string
   syntheticBenchmarkOnly: boolean
   calibrated: boolean
+  tokenizerVersion?: string
+  stopWords?: string[]
+  recommendedThreshold?: number
   structFeatures: string[]
   vocab: Record<string, number>
   idf: number[]
@@ -20,7 +23,18 @@ export interface ModelArtifact {
   sha256: string
 }
 
-function tokenize(text: string): string[] {
+function tokenize(text: string, artifact?: ModelArtifact): string[] {
+  if (artifact?.tokenizerVersion === 'v2-stop-3to20') {
+    const stop = new Set(artifact.stopWords || [])
+    const cleaned = (text || '')
+      .replace(/https?:\/\/\S+/gi, ' ')
+      .replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, ' ')
+      .replace(/\b20\d{2}\b/g, ' ')
+    const words = (cleaned.toLowerCase().match(/[a-z]{3,20}/g) || []).filter(w => !stop.has(w))
+    const out = [...words]
+    for (let i = 0; i < words.length - 1; i++) out.push(words[i] + '_' + words[i + 1])
+    return out
+  }
   const words = (text || '').toLowerCase().match(/[a-z]{2,}/g) || []
   const out = [...words]
   for (let i = 0; i < words.length - 1; i++) out.push(words[i] + '_' + words[i + 1])
@@ -75,9 +89,10 @@ export function runLocalInference(
   const invVocab = new Map<number, string>()
   for (const [k, v] of Object.entries(artifact.vocab)) invVocab.set(v, k)
 
-  for (const tok of tokenize(text)) {
+  for (const tok of tokenize(text, artifact)) {
+    if (!Object.hasOwn(artifact.vocab, tok)) continue
     const idx = artifact.vocab[tok]
-    if (idx !== undefined) counts.set(idx, (counts.get(idx) || 0) + 1)
+    counts.set(idx, (counts.get(idx) || 0) + 1)
   }
 
   const sparse: [number, number][] = []
@@ -111,10 +126,12 @@ export function runLocalInference(
 
   const rawScore = sigmoid(z)
   const elapsed = (typeof performance !== 'undefined' ? performance.now() : Date.now()) - t0
+  const posThr = artifact.recommendedThreshold ?? 0.65
+  const negThr = Math.min(0.35, posThr * 0.6)
   const predictedLabel: MlInferenceResult['predictedLabel'] =
-    rawScore >= 0.65 ? 'phishing' : rawScore <= 0.35 ? 'legitimate' : 'uncertain'
+    rawScore >= posThr ? 'phishing' : rawScore <= negThr ? 'legitimate' : 'uncertain'
   const confidence: MlInferenceResult['confidence'] =
-    rawScore >= 0.85 || rawScore <= 0.15 ? 'high' : rawScore >= 0.65 || rawScore <= 0.35 ? 'medium' : 'low'
+    rawScore >= Math.max(0.8, posThr + 0.2) || rawScore <= 0.15 ? 'high' : rawScore >= posThr || rawScore <= negThr ? 'medium' : 'low'
 
   return {
     modelVersion: artifact.modelVersion,

@@ -1,213 +1,673 @@
 {
-  "datasetVersion": "synthetic-multifamily-v1.0.0",
-  "datasetSource": "built-in synthetic multi-family corpus",
-  "syntheticBenchmarkOnly": true,
-  "warning": "Metrics below are measured on the synthetic multi-family benchmark in ml/corpus.json. Do NOT interpret these as real-world production phishing accuracy.",
-  "splitCounts": {
-    "totalRaw": 78,
-    "totalDeduplicated": 78,
-    "train": 42,
-    "val": 12,
-    "test": 24,
-    "trainGroups": [
-      "ph-invoice",
-      "ph-parcel",
-      "ph-hard-edge",
-      "lg-academic",
-      "lg-ops",
-      "lg-collab",
-      "sp-events"
-    ],
-    "valGroups": [
-      "ph-sso",
-      "lg-logistics"
-    ],
-    "testGroups": [
-      "ph-bank",
-      "ph-cloud",
-      "lg-hard-neg",
-      "sp-promo"
-    ]
-  },
-  "classDistribution": {
-    "phishing": 36,
-    "legitimate": 30,
-    "spamNonPhishing": 12
-  },
-  "models": {
-    "legacyInlineNb": {
-      "samples": 24,
-      "threshold": 0.5,
-      "confusionMatrix": {
-        "tp": 6,
-        "fp": 0,
-        "tn": 12,
-        "fn": 6
-      },
-      "accuracy": 0.75,
-      "precision": 1,
-      "recall": 0.5,
-      "f1": 0.6667,
-      "fpr": 0,
-      "fnr": 0.5,
-      "prAuc": 0.8856,
-      "avgLatencyMs": 0.0122,
-      "falsePositives": [],
-      "falseNegatives": [
-        {
-          "id": "syn-008",
-          "group": "ph-bank",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.3152,
-          "text": "Your debit card has been temporarily blocked verify pin and one time passcode immediately"
-        },
-        {
-          "id": "syn-010",
-          "group": "ph-bank",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.2348,
-          "text": "Refund pending enter your bank account number routing code and password to receive deposit"
-        },
-        {
-          "id": "syn-011",
-          "group": "ph-bank",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.3939,
-          "text": "Fraud department detected unauthorized login validate debit card details within two hours"
-        },
-        {
-          "id": "syn-027",
-          "group": "ph-cloud",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.0142,
-          "text": "New voicemail message waiting open attached html portal and enter office password to listen"
-        },
-        {
-          "id": "syn-029",
-          "group": "ph-cloud",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.2471,
-          "text": "Security certificate expired re-verify mailbox settings and enter your two factor passcode"
-        },
-        {
-          "id": "syn-030",
-          "group": "ph-cloud",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.3478,
-          "text": "IT policy upgrade submit recovery email and password immediately to keep shared drive access"
-        }
-      ]
+  "generatedAt": "2026-12-25T14:51:39.197Z",
+  "dataDirOutsideSync": "C:\\Users\\Rathan.R\\AppData\\Local\\tracemail-ml-data",
+  "sourceStats": {
+    "nazario-2005": {
+      "rawMessages": 456,
+      "parsed": 453,
+      "withHeaders": 453,
+      "withLinks": 450,
+      "withAttachments": 27
     },
-    "multinomialNb": {
-      "samples": 24,
-      "threshold": 0.5,
-      "confusionMatrix": {
-        "tp": 10,
-        "fp": 2,
-        "tn": 10,
-        "fn": 2
-      },
-      "accuracy": 0.8333,
-      "precision": 0.8333,
-      "recall": 0.8333,
-      "f1": 0.8333,
-      "fpr": 0.1667,
-      "fnr": 0.1667,
-      "prAuc": 0.9091,
-      "avgLatencyMs": 0.0292,
-      "falsePositives": [
-        {
-          "id": "syn-051",
-          "group": "lg-hard-neg",
-          "kind": "legitimate",
-          "label": 0,
-          "score": 0.8763,
-          "text": "Urgent team update today meeting moved from 3pm to 4pm in conference room B"
-        },
-        {
-          "id": "syn-070",
-          "group": "sp-promo",
-          "kind": "spam",
-          "label": 0,
-          "score": 0.6397,
-          "text": "Clearance event up to forty percent off kitchen appliances while stocks last"
-        }
-      ],
-      "falseNegatives": [
-        {
-          "id": "syn-025",
-          "group": "ph-cloud",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.3947,
-          "text": "Shared document encrypted sign in with your work email password to view confidential contract"
-        },
-        {
-          "id": "syn-029",
-          "group": "ph-cloud",
-          "kind": "phishing",
-          "label": 1,
-          "score": 0.2849,
-          "text": "Security certificate expired re-verify mailbox settings and enter your two factor passcode"
-        }
-      ]
+    "nazario-2021": {
+      "rawMessages": 101,
+      "parsed": 101,
+      "withHeaders": 101,
+      "withLinks": 89,
+      "withAttachments": 20
     },
-    "logisticRegressionHybrid": {
-      "samples": 24,
-      "threshold": 0.5,
-      "confusionMatrix": {
-        "tp": 12,
-        "fp": 1,
-        "tn": 11,
-        "fn": 0
-      },
-      "accuracy": 0.9583,
-      "precision": 0.9231,
-      "recall": 1,
-      "f1": 0.96,
-      "fpr": 0.0833,
-      "fnr": 0,
-      "prAuc": 1,
-      "avgLatencyMs": 0.0157,
-      "falsePositives": [
-        {
-          "id": "syn-051",
-          "group": "lg-hard-neg",
-          "kind": "legitimate",
-          "label": 0,
-          "score": 0.6044,
-          "text": "Urgent team update today meeting moved from 3pm to 4pm in conference room B"
-        }
-      ],
-      "falseNegatives": []
+    "nazario-2022": {
+      "rawMessages": 245,
+      "parsed": 244,
+      "withHeaders": 244,
+      "withLinks": 226,
+      "withAttachments": 20
+    },
+    "nazario-2023": {
+      "rawMessages": 419,
+      "parsed": 417,
+      "withHeaders": 417,
+      "withLinks": 398,
+      "withAttachments": 39
+    },
+    "nazario-2024": {
+      "rawMessages": 403,
+      "parsed": 403,
+      "withHeaders": 403,
+      "withLinks": 366,
+      "withAttachments": 55
+    },
+    "nazario-2025": {
+      "rawMessages": 481,
+      "parsed": 479,
+      "withHeaders": 479,
+      "withLinks": 416,
+      "withAttachments": 75
+    },
+    "sa-easy_ham": {
+      "rawMessages": 2500,
+      "parsed": 2500,
+      "withHeaders": 2500,
+      "withLinks": 2001,
+      "withAttachments": 16
+    },
+    "sa-easy_ham_2": {
+      "rawMessages": 1400,
+      "parsed": 1400,
+      "withHeaders": 1400,
+      "withLinks": 1360,
+      "withAttachments": 6
+    },
+    "sa-hard_ham": {
+      "rawMessages": 250,
+      "parsed": 250,
+      "withHeaders": 250,
+      "withLinks": 241,
+      "withAttachments": 5
+    },
+    "sa-spam": {
+      "rawMessages": 500,
+      "parsed": 496,
+      "withHeaders": 496,
+      "withLinks": 424,
+      "withAttachments": 8
+    },
+    "sa-spam_2": {
+      "rawMessages": 1397,
+      "parsed": 1382,
+      "withHeaders": 1382,
+      "withLinks": 1120,
+      "withAttachments": 13
     }
   },
-  "validationLr": {
-    "samples": 12,
-    "threshold": 0.5,
-    "confusionMatrix": {
-      "tp": 6,
-      "fp": 0,
-      "tn": 6,
-      "fn": 0
-    },
-    "accuracy": 1,
-    "precision": 1,
-    "recall": 1,
-    "f1": 1,
-    "fpr": 0,
-    "fnr": 0,
-    "prAuc": 1,
-    "avgLatencyMs": 0.0166,
-    "falsePositives": [],
-    "falseNegatives": []
+  "totalParsed": 8125,
+  "totalUnique": 7587,
+  "classCounts": {
+    "phishing": 1788,
+    "easy_ham": 3843,
+    "hard_ham": 248,
+    "spam": 1708
   },
-  "artifactSizeBytes": 3016,
-  "modelSha256": "6952976383fc48097af0cfb400ae9a669c0c769a0d66972e9021370610e352ad"
+  "splits": {
+    "train": {
+      "total": 4221,
+      "byKind": {
+        "phishing": 824,
+        "easy_ham": 2206,
+        "hard_ham": 129,
+        "spam": 1062
+      }
+    },
+    "val": {
+      "total": 1624,
+      "byKind": {
+        "phishing": 358,
+        "easy_ham": 903,
+        "hard_ham": 40,
+        "spam": 323
+      }
+    },
+    "testInTime": {
+      "total": 1303,
+      "byKind": {
+        "phishing": 167,
+        "easy_ham": 734,
+        "hard_ham": 79,
+        "spam": 323
+      }
+    },
+    "testOutOfTime2025": {
+      "total": 1575,
+      "byKind": {
+        "easy_ham": 734,
+        "hard_ham": 79,
+        "spam": 323,
+        "phishing": 439
+      }
+    }
+  },
+  "validationTunedThreshold": 0.325,
+  "artifactSizes": {
+    "baselineBytes": 3016,
+    "candidateBytes": 35475
+  },
+  "candidateAvgLatencyMs": 0.0709,
+  "candidateSha256": "b440af0f1b89accc059796fa67fc07945b128bf1ed25e429aa256111c574dedb",
+  "standalone_OOT_2025": {
+    "baselineSyntheticModel_t065": {
+      "samples": 1575,
+      "threshold": 0.65,
+      "confusionMatrix": {
+        "tp": 73,
+        "fp": 33,
+        "tn": 1103,
+        "fn": 366
+      },
+      "accuracy": 0.7467,
+      "precision": 0.6887,
+      "recall": 0.1663,
+      "f1": 0.2679,
+      "fpr": 0.029,
+      "fnr": 0.8337,
+      "prAuc": 0.5125,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 73,
+          "rate": 0.1663
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 12,
+          "rate": 0.0163
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 6,
+          "rate": 0.0759
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 15,
+          "rate": 0.0464
+        }
+      }
+    },
+    "rulesOnly_Review_t25": {
+      "samples": 1575,
+      "threshold": 0.25,
+      "confusionMatrix": {
+        "tp": 66,
+        "fp": 202,
+        "tn": 934,
+        "fn": 373
+      },
+      "accuracy": 0.6349,
+      "precision": 0.2463,
+      "recall": 0.1503,
+      "f1": 0.1867,
+      "fpr": 0.1778,
+      "fnr": 0.8497,
+      "prAuc": 0.3184,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 66,
+          "rate": 0.1503
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 142,
+          "rate": 0.1935
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 16,
+          "rate": 0.2025
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 44,
+          "rate": 0.1362
+        }
+      }
+    },
+    "rulesOnly_High_t65": {
+      "samples": 1575,
+      "threshold": 0.65,
+      "confusionMatrix": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 1136,
+        "fn": 439
+      },
+      "accuracy": 0.7213,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "fpr": 0,
+      "fnr": 1,
+      "prAuc": 0.3184,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 0,
+          "rate": 0
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 0,
+          "rate": 0
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 0,
+          "rate": 0
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 0,
+          "rate": 0
+        }
+      }
+    },
+    "candidateRealModel_tuned": {
+      "samples": 1575,
+      "threshold": 0.325,
+      "confusionMatrix": {
+        "tp": 421,
+        "fp": 16,
+        "tn": 1120,
+        "fn": 18
+      },
+      "accuracy": 0.9784,
+      "precision": 0.9634,
+      "recall": 0.959,
+      "f1": 0.9612,
+      "fpr": 0.0141,
+      "fnr": 0.041,
+      "prAuc": 0.9934,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 421,
+          "rate": 0.959
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 4,
+          "rate": 0.0054
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 4,
+          "rate": 0.0506
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 8,
+          "rate": 0.0248
+        }
+      }
+    }
+  },
+  "standalone_InTime": {
+    "baselineSyntheticModel_t065": {
+      "samples": 1303,
+      "threshold": 0.65,
+      "confusionMatrix": {
+        "tp": 59,
+        "fp": 33,
+        "tn": 1103,
+        "fn": 108
+      },
+      "accuracy": 0.8918,
+      "precision": 0.6413,
+      "recall": 0.3533,
+      "f1": 0.4556,
+      "fpr": 0.029,
+      "fnr": 0.6467,
+      "prAuc": 0.4719,
+      "byKind": {
+        "phishing": {
+          "n": 167,
+          "flagged": 59,
+          "rate": 0.3533
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 12,
+          "rate": 0.0163
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 6,
+          "rate": 0.0759
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 15,
+          "rate": 0.0464
+        }
+      }
+    },
+    "candidateRealModel_tuned": {
+      "samples": 1303,
+      "threshold": 0.325,
+      "confusionMatrix": {
+        "tp": 159,
+        "fp": 16,
+        "tn": 1120,
+        "fn": 8
+      },
+      "accuracy": 0.9816,
+      "precision": 0.9086,
+      "recall": 0.9521,
+      "f1": 0.9298,
+      "fpr": 0.0141,
+      "fnr": 0.0479,
+      "prAuc": 0.989,
+      "byKind": {
+        "phishing": {
+          "n": 167,
+          "flagged": 159,
+          "rate": 0.9521
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 4,
+          "rate": 0.0054
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 4,
+          "rate": 0.0506
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 8,
+          "rate": 0.0248
+        }
+      }
+    }
+  },
+  "finalCombinedScore_OOT_2025": {
+    "baselineCombined_Review25": {
+      "samples": 1575,
+      "threshold": 0.25,
+      "confusionMatrix": {
+        "tp": 71,
+        "fp": 202,
+        "tn": 934,
+        "fn": 368
+      },
+      "accuracy": 0.6381,
+      "precision": 0.2601,
+      "recall": 0.1617,
+      "f1": 0.1994,
+      "fpr": 0.1778,
+      "fnr": 0.8383,
+      "prAuc": 0.3362,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 71,
+          "rate": 0.1617
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 142,
+          "rate": 0.1935
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 16,
+          "rate": 0.2025
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 44,
+          "rate": 0.1362
+        }
+      }
+    },
+    "baselineCombined_High65": {
+      "samples": 1575,
+      "threshold": 0.65,
+      "confusionMatrix": {
+        "tp": 1,
+        "fp": 1,
+        "tn": 1135,
+        "fn": 438
+      },
+      "accuracy": 0.7213,
+      "precision": 0.5,
+      "recall": 0.0023,
+      "f1": 0.0045,
+      "fpr": 0.0009,
+      "fnr": 0.9977,
+      "prAuc": 0.3362,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 1,
+          "rate": 0.0023
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 0,
+          "rate": 0
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 1,
+          "rate": 0.0127
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 0,
+          "rate": 0
+        }
+      }
+    },
+    "candidateCombined_Review25": {
+      "samples": 1575,
+      "threshold": 0.25,
+      "confusionMatrix": {
+        "tp": 187,
+        "fp": 203,
+        "tn": 933,
+        "fn": 252
+      },
+      "accuracy": 0.7111,
+      "precision": 0.4795,
+      "recall": 0.426,
+      "f1": 0.4511,
+      "fpr": 0.1787,
+      "fnr": 0.574,
+      "prAuc": 0.6158,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 187,
+          "rate": 0.426
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 142,
+          "rate": 0.1935
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 17,
+          "rate": 0.2152
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 44,
+          "rate": 0.1362
+        }
+      }
+    },
+    "candidateCombined_High65": {
+      "samples": 1575,
+      "threshold": 0.65,
+      "confusionMatrix": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 1136,
+        "fn": 438
+      },
+      "accuracy": 0.7219,
+      "precision": 1,
+      "recall": 0.0023,
+      "f1": 0.0045,
+      "fpr": 0,
+      "fnr": 0.9977,
+      "prAuc": 0.6158,
+      "byKind": {
+        "phishing": {
+          "n": 439,
+          "flagged": 1,
+          "rate": 0.0023
+        },
+        "easy_ham": {
+          "n": 734,
+          "flagged": 0,
+          "rate": 0
+        },
+        "hard_ham": {
+          "n": 79,
+          "flagged": 0,
+          "rate": 0
+        },
+        "spam": {
+          "n": 323,
+          "flagged": 0,
+          "rate": 0
+        }
+      }
+    }
+  },
+  "shortcutAudit": {
+    "topPhishingTokens": [
+      {
+        "token": "ebay",
+        "weight": 4.4199
+      },
+      {
+        "token": "attached",
+        "weight": 3.7789
+      },
+      {
+        "token": "bank",
+        "weight": 3.7607
+      },
+      {
+        "token": "banking",
+        "weight": 3.7295
+      },
+      {
+        "token": "billing",
+        "weight": 3.6206
+      },
+      {
+        "token": "password",
+        "weight": 3.4781
+      },
+      {
+        "token": "image",
+        "weight": 3.3818
+      },
+      {
+        "token": "online_banking",
+        "weight": 3.3785
+      },
+      {
+        "token": "notification",
+        "weight": 3.3643
+      },
+      {
+        "token": "mailbox",
+        "weight": 3.2027
+      },
+      {
+        "token": "view",
+        "weight": 3.2007
+      },
+      {
+        "token": "total",
+        "weight": 3.123
+      },
+      {
+        "token": "kindly",
+        "weight": 3.0736
+      },
+      {
+        "token": "paypal",
+        "weight": 3.0722
+      },
+      {
+        "token": "incoming",
+        "weight": 2.9189
+      }
+    ],
+    "topLegitTokens": [
+      {
+        "token": "supplied",
+        "weight": -2.6102
+      },
+      {
+        "token": "mortgage",
+        "weight": -2.2146
+      },
+      {
+        "token": "link_discuss",
+        "weight": -1.9033
+      },
+      {
+        "token": "opt",
+        "weight": -1.7461
+      },
+      {
+        "token": "remove_subject",
+        "weight": -1.6258
+      },
+      {
+        "token": "fax",
+        "weight": -1.6219
+      },
+      {
+        "token": "subject_line",
+        "weight": -1.6154
+      },
+      {
+        "token": "root",
+        "weight": -1.541
+      },
+      {
+        "token": "claim",
+        "weight": -1.5061
+      },
+      {
+        "token": "bill",
+        "weight": -1.4599
+      },
+      {
+        "token": "chris",
+        "weight": -1.4538
+      },
+      {
+        "token": "tom",
+        "weight": -1.4254
+      },
+      {
+        "token": "lowest",
+        "weight": -1.3876
+      },
+      {
+        "token": "discuss",
+        "weight": -1.372
+      },
+      {
+        "token": "list_please",
+        "weight": -1.3705
+      }
+    ],
+    "structWeights": {
+      "replyMismatch": -0.2396,
+      "authFailCount": 1.4511,
+      "hasCredentialReq": 0.1052,
+      "hasUrgency": 0.1054,
+      "hasObscuredUrl": 0.1174,
+      "hasActiveAttachment": 0,
+      "externalLinkRatio": -0.0118
+    }
+  },
+  "caveats": [
+    "Domain/era shift: SpamAssassin ham & ordinary spam are from 2002-2003, while Nazario phishing spans 2005 and 2021-2025.",
+    "Even after stripping X-Spam-*, List-*, mailing-list tags, years, URLs, and emails, stylistic era differences remain.",
+    "Ordinary commercial spam is kept label=0 (non-phishing) and measured separately.",
+    "Probabilities are NOT calibrated (calibrated: false; phishingProbability: null)."
+  ]
 }
